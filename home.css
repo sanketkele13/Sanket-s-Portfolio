@@ -400,7 +400,24 @@ button {
 .skill-list span:hover {
   background: #c7f36b;
   border-color: #c7f36b;
-}
+  }
+.skill-categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  gap: 22px;
+  margin-top: 28px;
+  }
+.skill-category h3 {
+  margin: 0;
+  color: #62665e;
+  font: 10px/1.5 "DM Mono", monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  }
+.skill-category .skill-list {
+  margin-top: 12px;
+  }
+
 .work {
   padding-top: 100px;
   padding-bottom: 130px;
@@ -421,13 +438,77 @@ button {
 }
 .project-list {
   display: grid;
-  grid-template-columns: 1.12fr 0.88fr;
-  align-items: start;
-  gap: 34px;
-}
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 18px;
+  }
 .project-card {
   min-width: 0;
-}
+  }
+.github-project {
+  min-width: 0;
+  min-height: 258px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  background: #f5f5f0;
+  color: #161815;
+  border: 1px solid #d5d7cf;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+.github-project:hover {
+  transform: translateY(-3px);
+  border-color: #62665e;
+  }
+.github-project-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: #62665e;
+  font: 9px/1.5 "DM Mono", monospace;
+  letter-spacing: 0.08em;
+  }
+.github-project-mark {
+  padding: 6px 8px;
+  border: 1px solid #d5d7cf;
+  color: #161815;
+  }
+.github-project h3 {
+  margin: 30px 0 10px;
+  font-size: clamp(22px, 2.5vw, 30px);
+  line-height: 1.1;
+  letter-spacing: -0.055em;
+  font-weight: 600;
+  }
+.github-project-description {
+  margin: 0;
+  color: #62665e;
+  font-size: 13px;
+  line-height: 1.6;
+  }
+.github-project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: auto;
+  padding-top: 22px;
+  }
+.github-project-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  }
+.github-project-links a:hover {
+  color: #62665e;
+  }
+.github-project-links a:focus-visible {
+  outline: 2px solid #c7f36b;
+  outline-offset: 4px;
+  }
+
 .project-secondary {
   margin-top: 90px;
 }
@@ -640,7 +721,7 @@ button {
 }
 .timeline-item {
   display: grid;
-  grid-template-columns: 100px 1fr 40px;
+  grid-template-columns: 100px minmax(0, 1fr) auto;
   align-items: start;
   gap: 16px;
   border-bottom: 1px solid #d5d7cf;
@@ -1080,7 +1161,7 @@ button {
     margin-top: 40px;
   }
   .timeline-item {
-    grid-template-columns: 78px 1fr 34px;
+    grid-template-columns: 78px minmax(0, 1fr) auto;
     gap: 10px;
     padding: 20px 0;
   }
