@@ -456,6 +456,30 @@ button {
   border: 1px solid #d5d7cf;
   transition: transform 0.2s ease, border-color 0.2s ease;
   }
+.github-project-featured {
+  grid-column: 1 / -1;
+  min-height: 0;
+  }
+.github-project-featured h3 {
+  margin-top: 20px;
+  font-size: clamp(28px, 4vw, 42px);
+  }
+.github-project-featured .github-project-description {
+  max-width: 760px;
+  }
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+  }
+.project-tech span {
+  border: 1px solid #d5d7cf;
+  padding: 6px 9px;
+  color: #62665e;
+  font: 9px/1.4 "DM Mono", monospace;
+  letter-spacing: 0.04em;
+  }
 .github-project:hover {
   transform: translateY(-3px);
   border-color: #62665e;
